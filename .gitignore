@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.env
+*.env
+secrets/
+*.json
+!*.example.json
+reports/
+logs/
+.idea/
+.vscode/
